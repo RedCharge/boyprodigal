@@ -374,11 +374,7 @@ export default function Home() {
                      <div className="absolute inset-2 sm:inset-4 border border-white/10 z-20 pointer-events-none"></div>
                      
                      {/* Image with classic filter */}
-                     <img
-                       src={IMAGES.gallery[idx]}
-                       alt={`Vision ${idx + 1}`}
-                       className="absolute inset-0 w-full h-full object-cover grayscale transition-all duration-1000 group-hover:grayscale-0 group-hover:scale-110"
-                     />
+                     
                      
                      {/* Vintage overlay */}
                      <div className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-black opacity-60 mix-blend-multiply"></div>
