@@ -439,11 +439,7 @@ export default function Home() {
                 <div className="absolute -inset-2 sm:-inset-4 border border-red-900/30 rounded-sm opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
                 <div className="absolute -inset-1 sm:-inset-2 border border-white/10 rounded-sm"></div>
                 
-                <img
-                  src={nowAvailableProduct} 
-                  alt="Now Available Product"
-                  className="w-full h-auto object-cover shadow-2xl border border-white/10 grayscale hover:grayscale-0 transition-all duration-700"
-                />
+                
                 
                 {/* Red overlay on hover */}
                 <div className="absolute inset-0 bg-red-900/10 mix-blend-overlay opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
